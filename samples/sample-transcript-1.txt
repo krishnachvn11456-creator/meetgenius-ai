@@ -1,0 +1,38 @@
+Weekly Team Sync - January 15, 2024
+
+Participants:
+- Sarah Johnson (Product Manager)
+- Mike Chen (Engineering Lead)
+- Emily Rodriguez (Design Lead)
+- David Kim (Marketing)
+
+Sarah: Good morning everyone, thanks for joining. Let's start with a quick update on the Q1 roadmap.
+
+Mike: We've completed the authentication module last week. The team is now working on the payment integration feature. We're targeting completion by end of this month, January 31st.
+
+Emily: I've finished the mockups for the new dashboard. I'll send them over to Mike's team by Friday, January 19th for review.
+
+David: Marketing campaign for the launch is ready. We need to coordinate the launch date. I suggest February 1st.
+
+Sarah: Great progress everyone. Let's set the launch date to February 1st. Mike, can you confirm if the payment integration will be ready by then?
+
+Mike: Yes, we should be done by January 31st, so February 1st launch is feasible.
+
+Sarah: Perfect. Action items:
+1. Emily - send mockups to engineering by Friday, January 19th
+2. Mike - complete payment integration by January 31st
+3. David - finalize marketing materials and schedule campaign for February 1st
+4. Sarah - coordinate with legal team for terms of service review, due by January 25th
+
+Emily: I'll have those mockups ready.
+
+Mike: Payment integration is on track.
+
+David: Marketing materials are 90% done, will finalize this week.
+
+Sarah: Great. One more thing - we decided to add a dark mode feature based on user feedback. Emily, can you add this to the design backlog?
+
+Emily: Sure, I'll prioritize it for next sprint.
+
+Sarah: Perfect. Meeting adjourned. See everyone next week!
+

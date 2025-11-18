@@ -1,0 +1,43 @@
+Sprint Planning - January 22, 2024
+
+Team Members:
+- Tom Wilson (Scrum Master)
+- Maria Garcia (Backend Developer)
+- James Park (Frontend Developer)
+- Anna Smith (QA Engineer)
+
+Tom: Welcome to sprint planning. We're planning Sprint 23, which starts next Monday.
+
+Maria: I've reviewed the backlog. I can take on the user authentication refactor. This should take about 5 days, so I'll finish by Friday, January 26th.
+
+James: I'll work on the new notification system. Estimated 4 days, completion by Thursday, January 25th.
+
+Anna: I need to update the test suite for the new features. I'll coordinate with Maria and James to write tests as they complete features. Target: all tests done by January 27th.
+
+Tom: Good. We also have a bug report about the search functionality. Priority is high. Who can take this?
+
+James: I can squeeze it in. I'll fix the search bug first, then continue with notifications. Search fix by Tuesday, January 23rd.
+
+Tom: Perfect. Decision: We're committing to these 4 items for Sprint 23.
+
+Maria: One question - should we implement the new caching layer this sprint?
+
+Tom: Let's defer that to next sprint. Focus on current commitments first.
+
+Action items:
+- Maria: User authentication refactor, due January 26th
+- James: Fix search bug, due January 23rd
+- James: New notification system, due January 25th
+- Anna: Update test suite, coordinate with team, due January 27th
+- Tom: Schedule demo for Sprint 23 completion, target date: January 29th
+
+Tom: Any blockers?
+
+Maria: No blockers.
+
+James: All good.
+
+Anna: I'm ready to start.
+
+Tom: Great. Let's kick off Sprint 23!
+

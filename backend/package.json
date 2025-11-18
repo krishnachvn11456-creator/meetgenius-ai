@@ -1,0 +1,26 @@
+{
+  "name": "meetgenius-backend",
+  "version": "1.0.0",
+  "description": "Backend API for MeetGenius AI - orchestrates LLM, Google APIs, and Firestore",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["meeting", "summarizer", "google-apis"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.2",
+    "googleapis": "^129.0.0",
+    "firebase-admin": "^12.0.0",
+    "@google-cloud/secret-manager": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
+
